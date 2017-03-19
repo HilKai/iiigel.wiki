@@ -3,6 +3,7 @@ Die Notenrelevante Abgabe beinhaltet:
 --selbsterklärend 
 
 -Eine Profilansicht von User und Trainer 
+
 --In dieser Ansicht kann der Benutzer sein Profil sehen und hat einblick auf eine Liste von seinen Gruppen in denen er momentan arbeitet. Außerdem kann er von dort zu diesen Gurppen hinnavigieren und dort weiterarbeiten.
 Des Weiteren kann der Benutzer ein Profilbild hochladen und auch seine relevanten Daten wie EMail, Passwort etc. ändern 
 
